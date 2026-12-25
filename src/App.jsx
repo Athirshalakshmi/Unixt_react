@@ -1,22 +1,27 @@
-
-import Content from './Comp1/Content.jsx';
+import { useState, createContext } from 'react';
+import Header from './Comp1/Header.jsx';
 import Footer from './Comp1/Footer.jsx';
-import Header from'./Comp1/Header.jsx';
+import Content from './Comp1/Content.jsx';    
+import './App.css';     
+
+export let Usercontext = createContext();
 
 function App() {
-  
-  let User = "John Doe"
 
   return (
     <>
-    < Header User={User} />
-    <Content />
-    <Footer User="muru"/>
 
+        <Header />
+   
+       
 
+         <Content />
 
-    </>
-  )
+          <Footer />
+
+         </>
+
+  );
 }
 
-export default App
+export default App;
